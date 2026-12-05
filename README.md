@@ -13,8 +13,8 @@ This sample project demonstrates techniques for customizing individual views in 
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -27,37 +27,39 @@ This sample project demonstrates techniques for customizing individual views in 
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `CustomIndividualViews.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd how-to-customize-individual-views-of-blazor-scheduler
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
 Open the URL displayed in the terminal after the application starts.
 
-## Documentation
+## References
 
 For comprehensive information about the Syncfusion Blazor Scheduler and view customization:
 
-* **Blazor Introduction**: https://blazor.syncfusion.com/documentation/introduction
 * **Blazor Schedule Component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
 * **View Customization Guide**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/views
-* **Live Demo**: https://blazor.syncfusion.com/demos/scheduler/basic-views
+* **Live Demo**: https://blazor.syncfusion.com/demos/scheduler/basic-views?theme=fluent2
 
-## Usage Example
+## Usage example
 
 The sample demonstrates practical implementation patterns for:
-* Creating custom view templates
-* Styling individual views with CSS
-* Managing view-specific appointments
-* Configuring view intervals and work hours
-* Implementing view switching logic
+* [Creating custom view templates](https://blazor.syncfusion.com/demos/scheduler/custom-views?theme=fluent2)
+* [Styling individual views with CSS](https://blazor.syncfusion.com/demos/scheduler/individual-view-settings?theme=fluent2)
 
-## Additional Resources
+## Additional resources
 
 * [Syncfusion Blazor components](https://www.syncfusion.com/blazor-components)
 * [Blazor Scheduler API reference](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Schedule.SfSchedule-1.html)
